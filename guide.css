@@ -54,6 +54,7 @@ button:not([aria-pressed=true]):hover, select:hover { border-color:var(--link); 
 .explain .advice { color:var(--muted); margin:1.25rem 0; font-size:.84rem }
 .take { margin:1.25rem 0 .25rem }
 .take .contact { padding:.86rem 1.28rem; justify-content:center }
+.sheet-link { display:flex; width:fit-content; color:#e6e1fa }
 .explain h3 { font-size:1.05rem; padding-top:1.28rem; border-top:1px solid var(--rule); margin:1.15rem 0 .5rem }
 .explain ol { padding-left:1.4rem; margin:0 }
 .explain li { padding-left:.23rem; margin:.6rem 0 }

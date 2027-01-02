@@ -123,6 +123,7 @@
     const name = 'HachiCue-' + pad(count) + '.hachicue';
     file.href = file.dataset.files + name;
     file.download = name;
+    if ($('sheet')) $('sheet').hash = 'page=' + (count - 2);
     file.querySelector('span').textContent = t.load.replace('{n}',count);
     selected = -1;
     render();
