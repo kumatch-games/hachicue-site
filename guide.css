@@ -1,0 +1,90 @@
+body.lesson { background:radial-gradient(ellipse 1000px 660px at 20% -170px,#2c205d,transparent) }
+.lesson main,.lesson header,.lesson footer { max-width:72rem }
+.lesson header { padding-block:1.1rem; border-bottom:1px solid var(--rule) }
+.lesson .brand img { border-radius:23% }
+.lesson .lead { padding:1.3rem 0 1.9rem }
+.lesson h1 { font-size:clamp(2.05rem,4.45vw,3.5rem); padding:.5rem 0 0; line-height:1.25; letter-spacing:-.05em }
+.lesson .lead p { margin:.44rem 0 0; font-size:1.04rem; text-wrap:pretty }
+.back { display:inline-flex; gap:.55rem; align-items:center; font-size:.9rem; font-weight:670; text-decoration:none }
+.workbench { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:clamp(1.8rem,4.6vw,4rem); align-items:start; margin-bottom:2.5rem }
+.lesson-live { min-width:0 }
+.lesson-live[hidden]+.explain { grid-column:1/-1; max-width:45rem }
+.lesson [hidden] { display:none !important }
+button,select,input { font:inherit; color:inherit; accent-color:var(--accent); min-width:0 }
+button,select { font-weight:660; background:none; border:1px solid transparent; cursor:pointer; padding:0; touch-action:manipulation }
+button:active { opacity:.83 }
+.controls,.controls label,.topline,.compare,.transport,.cues,.compare button,.overline,.file-list { display:flex; align-items:center }
+.controls,.topline { justify-content:space-between }
+.controls { gap:.8rem; margin-bottom:.85rem }
+.controls label { font-size:.88rem; font-weight:650; gap:.7rem; line-height:1.4 }
+select { min-height:2.65rem; padding:.4rem .85rem; border:1px solid #514967; border-radius:.72rem; background-color:#211e32; font-size:1rem }
+.board { background:linear-gradient(150deg,#241d3a 0%,#181625 60%); border:1px solid #4c4168; border-radius:1.3rem; overflow:hidden; box-shadow:0 12px 42px #0002 }
+.topline { gap:.6rem; padding:.9rem 1.25rem .65rem; flex-wrap:wrap }
+.compare { gap:.16rem; border-radius:.82rem; padding:.21rem; background:#0f0d19 }
+.compare button { padding:.45rem .92rem; border-radius:.65rem; color:#c4beda; font-size:.87rem; min-height:2.4rem; line-height:1.35; gap:.42em }
+.compare b { font-variant-numeric:tabular-nums; font-size:1rem }
+.compare button[aria-pressed=true] { color:white; background:#6844d1 }
+#cue-title { font-weight:650; font-size:.92rem; color:#eeeaff; font-variant-numeric:tabular-nums }
+.stage { display:block; width:100% }
+.stage text { font-family:ui-rounded,system-ui,sans-serif; font-variant-numeric:tabular-nums }
+.audience { display:flex; align-items:center; gap:.85em; justify-content:center; letter-spacing:.15em; color:var(--muted); font-size:.74rem; line-height:2.1; font-weight:600 }
+.audience:before,.audience:after { content:''; width:19%; height:1px; background:linear-gradient(90deg,transparent,#665885) }
+.audience:after { transform:rotate(180deg) }
+.transport { gap:1rem; padding:.52rem 1.25rem 1rem }
+#play { display:grid; place-items:center; width:3rem; height:3rem; border-radius:50%; background:var(--accent); color:#100c20; flex:none }
+#play svg { width:1.38rem; height:1.38rem; fill:currentColor }
+#scrub { flex:1; margin:0; cursor:pointer; height:44px }
+#bar-count { font-size:.94rem; font-weight:600; font-variant-numeric:tabular-nums; color:#ddd7f7 }
+.cues { gap:.6rem; margin-top:.77rem }
+.cues button { flex:1 1 0; align-self:stretch; min-width:0; border-radius:.82rem; background:#191724; display:flex; align-items:center; flex-direction:column; border:1px solid #39344e; gap:.28rem; padding:.58rem .15rem .45rem; line-height:1.4; font-size:.82rem; color:var(--muted); overflow-wrap:anywhere }
+.cues svg { width:75%; max-width:5rem; display:block }
+.cues button[aria-pressed=true] { border-color:#bda8ff; background:#2c2245; color:#fff; box-shadow:0 0 0 1px #bda8ff inset }
+button:not([aria-pressed=true]):hover, select:hover { border-color:var(--link); color:white }
+#play:hover { background:#deff97; color:#0e0d17 }
+#updates { min-height:1.6em; font-size:.88rem; font-variant-numeric:tabular-nums; line-height:1.65; margin:.9rem 0 .19rem }
+#copy-link,.get-app,.take .contact { display:inline-flex; align-items:center; gap:.5rem; line-height:1.45; min-height:44px; font-weight:690 }
+#copy-link,.get-app { color:var(--link); padding:0; font-size:.91rem; border:none }
+#copy-link svg,.take svg { width:1.13rem; height:1.13rem; flex:none }
+#copy-text { width:100%; font-size:1rem; padding:.6rem; border-radius:.5rem; border:1px solid var(--link); background:#211e32 }
+.explain { padding-top:.34rem }
+.overline { letter-spacing:.04em; font-weight:680; font-size:.78rem; color:var(--link); gap:.67rem }
+.lights { width:.55rem; height:.55rem; background:var(--accent); border-radius:50%; box-shadow:.77rem 0 #9fe4ff,1.54rem 0 #ff9bba; margin-right:1.54rem }
+.explain h2 { font-size:clamp(1.34rem,2.3vw,1.78rem); margin:.6rem 0 .5rem; line-height:1.4; text-wrap:balance }
+.explain p,.explain ol { font-size:.94rem; line-height:1.72; color:#d7d5e6 }
+.explain .advice { color:var(--muted); margin:1.25rem 0; font-size:.84rem }
+.take { margin:1.25rem 0 .25rem }
+.take .contact { padding:.86rem 1.28rem; justify-content:center }
+.explain h3 { font-size:1.05rem; padding-top:1.28rem; border-top:1px solid var(--rule); margin:1.15rem 0 .5rem }
+.explain ol { padding-left:1.4rem; margin:0 }
+.explain li { padding-left:.23rem; margin:.6rem 0 }
+.explain li::marker { color:var(--link); font-weight:800 }
+.file-list { flex-wrap:wrap; gap:.65rem 1rem; padding:1rem 0 }
+.file-list a { display:inline-flex; align-items:center; min-height:44px }
+.lesson footer { border-top:1px solid var(--rule) }
+@media(max-width:875px) {
+ .workbench { grid-template-columns:minmax(0,1fr); gap:1.25rem }
+ .lesson main,.lesson header,.lesson footer { max-width:43rem }
+ .explain { padding-top:1.3rem; border-top:1px solid var(--rule) }
+}
+@media(max-width:560px) {
+ .lesson header { padding-block:.9rem .46rem; gap:.24rem 1rem }
+ .lesson nav { gap:.3rem .86rem }
+ .lesson nav a { font-size:.82rem; line-height:2.65 }
+ .lesson .lead { padding:.85rem 0 1rem }
+ .lesson h1 { padding:.3rem 0 0; font-size:clamp(1.65rem,6.9vw,2.05rem) }
+ .lesson .lead p { font-size:.95rem; line-height:1.58 }
+ .controls { margin-bottom:.65rem }
+ .controls label { display:grid; flex:1; gap:.28rem; font-size:.82rem }
+ .controls select { padding:.36rem .65rem; min-height:44px; width:100% }
+ .compare button { font-size:.79rem; padding:.4rem .58rem; min-height:2.5rem; gap:.29rem }
+ .topline { padding:.7rem .78rem .46rem; gap:.26rem }
+ #cue-title { font-size:.78rem }
+ .transport { padding:.33rem .85rem .72rem; gap:.68rem }
+ #bar-count { font-size:.84rem }
+ #play { width:2.78rem; height:2.78rem }
+ .cues { gap:.35rem; margin-top:.6rem }
+ .cues button { font-size:.76rem; border-radius:.6rem }
+ #updates { margin-top:.67rem }
+ .take .contact { width:100% }
+}
+@media print { .transport,#copy-link,.take,.get-app,.back,.controls select { display:none } .workbench { display:block } .board { break-inside:avoid } }
